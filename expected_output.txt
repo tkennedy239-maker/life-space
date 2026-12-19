@@ -1,0 +1,72 @@
+========================================================================
+1. PROTON-LEAK CELL (main text 5.3; ESM S5)
+========================================================================
+Membrane area A_m            = 3.1416e-12 m^2
+u at 30 C                    = 3.828
+w_H at 30 C, pH 5            = 21.26 kJ mol^-1 (conc. 11.61 + electrical 9.65)
+Leak J_H at 30 C, pH 5       = 1.229e-19 mol/cell/s = 7.402e+04 H+/s
+Pumping power P_H            = 6.145 fW
+Left for growth              = 8.855 fW
+Gross / net growth           = 0.1063 / 0.0863 h^-1 (doubling time 8.0 h)
+E_B d                        = 1.667 fW
+Stress budget B, J_E         = 13.333 fW, 2.667e-19 mol/cell/s
+Energy/transport crossover   = 31.575 fW (30 C)
+
+Table S6. 20 fW, external pH 5
+ T (C)   kH/kH0  P_H (fW)       net, ref    net, rising
+    30    1.000     6.145    0.0863 h^-1    0.0863 h^-1
+    40    1.660     9.903    0.0412 h^-1    0.0172 h^-1
+    50    2.670    15.485          fails          fails
+
+Table S7. Acid-side pH limits
+ T (C)      20 fW ref   20 fW rising   40 fW either
+    30    4.664 (e)    4.664 (e)    4.392 (t)
+    40    4.871 (e)    4.941 (e)    4.600 (t)
+    50    5.065 (e)    5.324 (e)    4.794 (t)
+Max w_H at any tabulated limit = 24.78 kJ mol^-1 (< e_ATP = 50)
+40 fW, 30 C: pumping at limit 24.908 fW, left 10.092 fW, net growth 0.101 h^-1
+
+Worked cases in the text
+  pH 4.75, 30 C: margin +4.07 fW, net growth 0.029 h^-1
+  pH 4.75, 40 C: margin -2.61 fW, net growth fails
+  pH 4.90, 40 C, reference: pumping 12.47 fW, left 2.53 fW, net +0.010 h^-1
+  pH 4.90, 40 C, rising_repair: pumping 12.47 fW, left 0.53 fW, net -0.014 h^-1
+  Sensitivity at 30 C, 20 fW (figure 3b curves): doubling / halving k_H
+    k_H x2: pH limit 4.965 (base 4.664)
+    k_H x0.5: pH limit 4.363 (base 4.664)
+
+========================================================================
+2. DIATOMS (main text 5.4; ESM S4)
+========================================================================
+Table S3. S* (umol l^-1)
+species, nutrient              K     r    d=0.2    d=0.4    d=0.6
+A. formosa, P               0.02   0.9 0.005714    0.016     0.04
+A. formosa, Si              3.94   1.1   0.8756    2.251    4.728
+C. meneghiniana, P          0.25   0.8  0.08333     0.25     0.75
+C. meneghiniana, Si         1.44   1.3   0.2618     0.64    1.234
+
+Table S4. Net growth at d = 0.4 doublings d^-1
+  P 0.05  Si 3.0                A. formosa +0.076   C. meneghiniana -0.267
+  P 0.4   Si 1.0                A. formosa -0.177   C. meneghiniana +0.092
+  P 0.05  Si 1.0  (recombined)  A. formosa -0.177   C. meneghiniana -0.267
+  P 0.225 Si 2.0  (midpoint)    A. formosa -0.030   C. meneghiniana -0.021
+
+========================================================================
+3. ICE LINE (main text 6.2; ESM S6.4, table S8)
+========================================================================
+      -2 C : a_w = 0.981
+     -15 C : a_w = 0.864
+     -20 C : a_w = 0.823
+     -35 C : a_w = 0.711
+     -50 C : a_w = 0.624
+   -58.8 C : a_w = 0.585
+  Ice line reaches a_w = 0.585 at -58.8 C
+
+========================================================================
+4. SCALED BOUNDARIES (figures 1a,b and 2; ESM S3)
+========================================================================
+  Fig 1a, s1 = 0.5: quadratic costs allow s2 = 0.87; linear costs allow s2 = 0.50
+  Fig 1b, kappa = +0.6: boundary on diagonal at s = 0.664
+  Fig 1b, kappa = +0.0: boundary on diagonal at s = 0.707
+  Fig 1b, kappa = -0.6: boundary on diagonal at s = 0.783
+  Fig 2b: net growth crosses zero at P_use = 1.1; plateau 0.5 reached at P_use = 1.6

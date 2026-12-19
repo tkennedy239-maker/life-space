@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Code for: The Life Space and the conditions for biological persistence"
+authors:
+  - family-names: Kennedy
+    given-names: Tom
+    affiliation: "Department of Biology, University of New Mexico"
+    orcid: "https://orcid.org/0009-0007-0495-9701"
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
