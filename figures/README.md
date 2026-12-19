@@ -1,7 +1,11 @@
 # Figure scripts
 
-Place the scripts that draw main-text figures 1–4 here, one per figure
-(for example `fig1_boundaries.py`, `fig2_power.py`, `fig3_proton_leak.py`,
-`fig4_temperature_water_activity.py`). Each script should import its
-parameters from `../life_space_calculations.py`, so the figures and the
-tabulated values come from the same code.
+Each script draws one main-text figure and imports its parameters from
+`../life_space_calculations.py`, so the figures and the tabulated values come
+from the same code. Run a script from anywhere; it writes its PNG beside itself.
+
+| Script | Figure |
+| --- | --- |
+| `fig4_temperature_water_activity.py` | Figure 4: joint evaluation in the temperature–water activity plane |
+
+Scripts for figures 1–3 are to be added.
