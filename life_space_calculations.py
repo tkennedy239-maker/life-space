@@ -237,9 +237,10 @@ def ice_report():
     print("\n" + "=" * 72)
     print("3. ICE LINE (main text 6.2; ESM S6.4, table S8)")
     print("=" * 72)
-    for t in (-2, -15, -20, -35, -50, -58.8):
+    for t in (-2, -15, -20, -35, -47.7, -50, -58.8):
         print(f"  {t:>6} C : a_w = {aw_ice(t):.3f}")
-    print(f"  Ice line reaches a_w = 0.585 at {t_at_aw(0.585):.1f} C")
+    print(f"  Ice line reaches a_w = 0.585 (cell division) at {t_at_aw(0.585):.1f} C")
+    print(f"  Ice line reaches a_w = 0.635 (population growth) at {t_at_aw(0.635):.1f} C")
 
 
 # ---------------------------------------------------------------------------

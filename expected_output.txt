@@ -58,9 +58,11 @@ Table S4. Net growth at d = 0.4 doublings d^-1
      -15 C : a_w = 0.864
      -20 C : a_w = 0.823
      -35 C : a_w = 0.711
+   -47.7 C : a_w = 0.635
      -50 C : a_w = 0.624
    -58.8 C : a_w = 0.585
-  Ice line reaches a_w = 0.585 at -58.8 C
+  Ice line reaches a_w = 0.585 (cell division) at -58.8 C
+  Ice line reaches a_w = 0.635 (population growth) at -47.7 C
 
 ========================================================================
 4. SCALED BOUNDARIES (figures 1a,b and 2; ESM S3)
