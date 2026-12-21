@@ -1,5 +1,7 @@
 # The Life Space: calculations
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468273.svg)](https://doi.org/10.5281/zenodo.25468273)
+
 Code for **"The Life Space and the conditions for biological persistence"**
 (T. Kennedy; submitted to *Journal of the Royal Society Interface*).
 
@@ -32,5 +34,5 @@ Scripts for main-text figures 1–4 are in `figures/`.
 
 ## Licence and citation
 
-MIT licence (see `LICENSE`). If you use this code, please cite the article;
+MIT licence (see `LICENSE`). Version 1.0.0 is archived on Zenodo (doi:10.5281/zenodo.25468273). If you use this code, please cite the article;
 citation metadata are in `CITATION.cff`.

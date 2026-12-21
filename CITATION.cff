@@ -9,3 +9,5 @@ authors:
 version: 1.0.0
 date-released: 2026-12-19
 license: MIT
+doi: 10.5281/zenodo.25468273
+repository-code: "https://github.com/tkennedy239-maker/life-space"
